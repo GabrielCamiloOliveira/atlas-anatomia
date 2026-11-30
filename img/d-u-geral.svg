@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720">
+<rect width="800" height="720" fill="#fbf7f0"/>
+<rect x="382" y="40" width="36" height="470" rx="6" fill="#efe6d6" stroke="#d8cbb4"/>
+<line x1="382" y1="60" x2="418" y2="60" stroke="#d8cbb4" stroke-width="2"/>
+<line x1="382" y1="102" x2="418" y2="102" stroke="#d8cbb4" stroke-width="2"/>
+<line x1="382" y1="144" x2="418" y2="144" stroke="#d8cbb4" stroke-width="2"/>
+<line x1="382" y1="186" x2="418" y2="186" stroke="#d8cbb4" stroke-width="2"/>
+<line x1="382" y1="228" x2="418" y2="228" stroke="#d8cbb4" stroke-width="2"/>
+<line x1="382" y1="270" x2="418" y2="270" stroke="#d8cbb4" stroke-width="2"/>
+<line x1="382" y1="312" x2="418" y2="312" stroke="#d8cbb4" stroke-width="2"/>
+<line x1="382" y1="354" x2="418" y2="354" stroke="#d8cbb4" stroke-width="2"/>
+<line x1="382" y1="396" x2="418" y2="396" stroke="#d8cbb4" stroke-width="2"/>
+<line x1="382" y1="438" x2="418" y2="438" stroke="#d8cbb4" stroke-width="2"/>
+<line x1="382" y1="480" x2="418" y2="480" stroke="#d8cbb4" stroke-width="2"/>
+<path d="M418,255 L270,255" fill="none" stroke="#9c2c24" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M418,255 L270,255" fill="none" stroke="#d0473c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M425,30 L425,470 L470,575 M425,470 L380,575" fill="none" stroke="#9c2c24" stroke-width="34" stroke-linejoin="round"/><path d="M425,30 L425,470 L470,575 M425,470 L380,575" fill="none" stroke="#d0473c" stroke-width="28" stroke-linejoin="round"/>
+<path d="M430,240 L536,232" fill="none" stroke="#9c2c24" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M430,240 L536,232" fill="none" stroke="#d0473c" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370,30 L370,480 L330,580 M370,480 L420,585" fill="none" stroke="#2d5486" stroke-width="40" stroke-linejoin="round"/><path d="M370,30 L370,480 L330,580 M370,480 L420,585" fill="none" stroke="#4a78b8" stroke-width="34" stroke-linejoin="round"/>
+<path d="M268,282 L352,282" fill="none" stroke="#2d5486" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="M268,282 L352,282" fill="none" stroke="#4a78b8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M536,258 L388,272" fill="none" stroke="#2d5486" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="M536,258 L388,272" fill="none" stroke="#4a78b8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M230,150 C180,150 165,200 168,260 C170,320 190,370 235,370 C272,370 288,340 280,315 C272,296 262,282 262,264 C262,246 272,232 280,214 C292,182 272,150 230,150 Z" fill="#a84a4a" stroke="#6e2a2a" stroke-width="3"/>
+<path d="M570,125 C620,125 635,175 632,235 C630,295 610,345 565,345 C528,345 512,315 520,290 C528,272 538,256 538,238 C538,220 528,206 520,188 C508,156 528,125 570,125 Z" fill="#a84a4a" stroke="#6e2a2a" stroke-width="3"/>
+<path d="M200,175 C185,210 185,300 205,345" stroke="#c97070" stroke-width="6" fill="none" opacity=".6"/>
+<path d="M600,150 C615,185 615,280 598,320" stroke="#c97070" stroke-width="6" fill="none" opacity=".6"/>
+<path d="M268,292 C300,330 300,420 310,500 C318,560 335,585 350,605" fill="none" stroke="#b39b5e" stroke-width="12"/><path d="M268,292 C300,330 300,420 310,500 C318,560 335,585 350,605" fill="none" stroke="#efe2b4" stroke-width="8"/>
+<path d="M532,266 C505,320 500,420 492,500 C485,560 468,585 452,605" fill="none" stroke="#b39b5e" stroke-width="12"/><path d="M532,266 C505,320 500,420 492,500 C485,560 468,585 452,605" fill="none" stroke="#efe2b4" stroke-width="8"/>
+<path d="M330,590 C330,566 470,566 470,590 C480,648 450,690 400,690 C350,690 320,648 330,590 Z" fill="#e7b0a4" stroke="#a8645a" stroke-width="3"/>
+<rect x="393" y="688" width="14" height="24" fill="#e7b0a4" stroke="#a8645a" stroke-width="2"/>
+<rect x="20" y="470" width="215" height="215" rx="10" fill="#fff" stroke="#d8cbb4"/>
+<text x="127" y="492" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#7a6a5a">Rim em corte transversal</text>
+<text x="127" y="522" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#7a6a5a">▲ ANTERIOR</text>
+<text x="127" y="674" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#7a6a5a">▼ POSTERIOR</text>
+<path d="M60,592 C60,548 120,535 160,545 C185,552 196,565 188,580 L170,592 L188,604 C196,620 185,634 160,640 C120,650 60,636 60,592 Z" fill="#a84a4a" stroke="#6e2a2a" stroke-width="3"/>
+<text x="196" y="597" text-anchor="start" font-family="sans-serif" font-size="11" fill="#7a6a5a">hilo</text>
+<text x="16" y="710" font-family="sans-serif" font-size="13" fill="#7a6a5a">Esquema — vista anterior. Direita do paciente = esquerda da tela.</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+<rect width="800" height="600" fill="#fbf7f0"/>
+<rect x="30" y="50" width="510" height="360" fill="#f3d9c6" stroke="#d8b9a0"/><rect x="30" y="410" width="510" height="170" fill="#efc7cc" stroke="#d8b0b4"/>
+<text x="40" y="74" text-anchor="start" font-family="sans-serif" font-size="13" font-weight="bold" fill="#9a7a66">CÓRTEX</text>
+<text x="40" y="572" text-anchor="start" font-family="sans-serif" font-size="13" font-weight="bold" fill="#9a7a66">MEDULA</text>
+<path d="M420,120 C480,120 480,160 430,165 C380,170 380,210 440,212 C500,214 500,255 440,258 C380,262 385,300 445,302 C500,304 505,345 445,348" fill="none" stroke="#e8d68a" stroke-width="14" stroke-linecap="round"/>
+<path d="M395,110 C430,120 470,102 515,116" fill="none" stroke="#b5485a" stroke-width="2"/>
+<path d="M395,140 C430,150 470,132 515,146" fill="none" stroke="#b5485a" stroke-width="2"/>
+<path d="M395,170 C430,180 470,162 515,176" fill="none" stroke="#b5485a" stroke-width="2"/>
+<path d="M395,200 C430,210 470,192 515,206" fill="none" stroke="#b5485a" stroke-width="2"/>
+<path d="M395,230 C430,240 470,222 515,236" fill="none" stroke="#b5485a" stroke-width="2"/>
+<path d="M395,260 C430,270 470,252 515,266" fill="none" stroke="#b5485a" stroke-width="2"/>
+<path d="M395,290 C430,300 470,282 515,296" fill="none" stroke="#b5485a" stroke-width="2"/>
+<path d="M395,320 C430,330 470,312 515,326" fill="none" stroke="#b5485a" stroke-width="2"/>
+<path d="M395,350 C430,360 470,342 515,356" fill="none" stroke="#b5485a" stroke-width="2"/>
+<path d="M400,105 C408,180 392,280 404,360" fill="none" stroke="#b5485a" stroke-width="2"/>
+<path d="M422,105 C430,180 414,280 426,360" fill="none" stroke="#b5485a" stroke-width="2"/>
+<path d="M444,105 C452,180 436,280 448,360" fill="none" stroke="#b5485a" stroke-width="2"/>
+<path d="M466,105 C474,180 458,280 470,360" fill="none" stroke="#b5485a" stroke-width="2"/>
+<path d="M488,105 C496,180 480,280 492,360" fill="none" stroke="#b5485a" stroke-width="2"/>
+<path d="M510,105 C518,180 502,280 514,360" fill="none" stroke="#b5485a" stroke-width="2"/>
+<text x="420" y="395" text-anchor="start" font-family="sans-serif" font-size="11" fill="#7a6a5a">túbulo + capilares</text>
+<path d="M30,418 L540,418" fill="none" stroke="#9c2c24" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M30,418 L540,418" fill="none" stroke="#d0473c" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30,442 L540,442" fill="none" stroke="#2d5486" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="M30,442 L540,442" fill="none" stroke="#4a78b8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,418 L150,590" fill="none" stroke="#9c2c24" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path d="M150,418 L150,590" fill="none" stroke="#d0473c" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M195,442 L195,590" fill="none" stroke="#2d5486" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><path d="M195,442 L195,590" fill="none" stroke="#4a78b8" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300,418 L300,70" fill="none" stroke="#9c2c24" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M300,418 L300,70" fill="none" stroke="#d0473c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M235,442 L235,70" fill="none" stroke="#2d5486" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M235,442 L235,70" fill="none" stroke="#4a78b8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300,120 L330,114" fill="none" stroke="#9c2c24" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M300,120 L330,114" fill="none" stroke="#d0473c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="352" cy="114" r="22" fill="#f7efe0" stroke="#c9a77a" stroke-width="2"/><circle cx="352" cy="114" r="15" fill="#c43c3c"/>
+<path d="M366,126 L400,140" fill="none" stroke="#6e2238" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M366,126 L400,140" fill="none" stroke="#a83a5a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400,182 L238,195" fill="none" stroke="#3a4f86" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M400,182 L238,195" fill="none" stroke="#6b7fb8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300,220 L330,214" fill="none" stroke="#9c2c24" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M300,220 L330,214" fill="none" stroke="#d0473c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="352" cy="214" r="22" fill="#f7efe0" stroke="#c9a77a" stroke-width="2"/><circle cx="352" cy="214" r="15" fill="#c43c3c"/>
+<path d="M366,226 L400,240" fill="none" stroke="#6e2238" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M366,226 L400,240" fill="none" stroke="#a83a5a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400,282 L238,295" fill="none" stroke="#3a4f86" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M400,282 L238,295" fill="none" stroke="#6b7fb8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M300,320 L330,314" fill="none" stroke="#9c2c24" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M300,320 L330,314" fill="none" stroke="#d0473c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="352" cy="314" r="22" fill="#f7efe0" stroke="#c9a77a" stroke-width="2"/><circle cx="352" cy="314" r="15" fill="#c43c3c"/>
+<path d="M366,326 L400,340" fill="none" stroke="#6e2238" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M366,326 L400,340" fill="none" stroke="#a83a5a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400,382 L238,395" fill="none" stroke="#3a4f86" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M400,382 L238,395" fill="none" stroke="#6b7fb8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="555" y="60" width="235" height="360" rx="10" fill="#fff" stroke="#d8cbb4"/>
+<text x="672" y="84" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#7a6a5a">Corpúsculo renal (ampliado)</text>
+<line x1="374" y1="110" x2="555" y2="90" stroke="#b8a890" stroke-dasharray="5 4"/><line x1="374" y1="124" x2="555" y2="410" stroke="#b8a890" stroke-dasharray="5 4"/>
+<circle cx="690" cy="250" r="88" fill="#f7efe0" stroke="#c9a77a" stroke-width="4"/>
+<path d="M626,232 C643,234 713,234 683,264 C658,294 650,266 626,262" fill="none" stroke="#c43c3c" stroke-width="5"/>
+<path d="M626,232 C643,210 713,210 683,240 C658,270 650,266 626,262" fill="none" stroke="#c43c3c" stroke-width="5"/>
+<path d="M626,232 C628,215 698,215 668,245 C643,275 650,266 626,262" fill="none" stroke="#c43c3c" stroke-width="5"/>
+<path d="M626,232 C676,230 746,230 716,260 C691,290 650,266 626,262" fill="none" stroke="#c43c3c" stroke-width="5"/>
+<path d="M626,232 C674,226 744,226 714,256 C689,286 650,266 626,262" fill="none" stroke="#c43c3c" stroke-width="5"/>
+<path d="M626,232 C662,226 732,226 702,256 C677,286 650,266 626,262" fill="none" stroke="#c43c3c" stroke-width="5"/>
+<path d="M626,232 C615,238 685,238 655,268 C630,298 650,266 626,262" fill="none" stroke="#c43c3c" stroke-width="5"/>
+<path d="M626,232 C663,232 733,232 703,262 C678,292 650,266 626,262" fill="none" stroke="#c43c3c" stroke-width="5"/>
+<path d="M626,232 C620,189 690,189 660,219 C635,249 650,266 626,262" fill="none" stroke="#c43c3c" stroke-width="5"/>
+<path d="M626,232 C629,209 699,209 669,239 C644,269 650,266 626,262" fill="none" stroke="#c43c3c" stroke-width="5"/>
+<path d="M626,232 C661,218 731,218 701,248 C676,278 650,266 626,262" fill="none" stroke="#c43c3c" stroke-width="5"/>
+<path d="M626,232 C663,204 733,204 703,234 C678,264 650,266 626,262" fill="none" stroke="#c43c3c" stroke-width="5"/>
+<path d="M626,232 C659,231 729,231 699,261 C674,291 650,266 626,262" fill="none" stroke="#c43c3c" stroke-width="5"/>
+<path d="M626,232 C636,256 706,256 676,286 C651,316 650,266 626,262" fill="none" stroke="#c43c3c" stroke-width="5"/>
+<path d="M560,168 L628,226" fill="none" stroke="#9c2c24" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/><path d="M560,168 L628,226" fill="none" stroke="#d0473c" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M628,268 L565,318" fill="none" stroke="#6e2238" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M628,268 L565,318" fill="none" stroke="#a83a5a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M776,250 L790,250" stroke="#e8d68a" stroke-width="18"/>
+<text x="672" y="372" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#7a6a5a">polo vascular à esquerda</text>
+<text x="672" y="388" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#7a6a5a">polo urinário (túbulo) à direita</text>
+<text x="16" y="590" font-family="sans-serif" font-size="13" fill="#7a6a5a">Esquema — circulação do néfron (córtex em cima, medula embaixo).</text>
+</svg>

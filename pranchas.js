@@ -104,3 +104,4 @@ const PRANCHAS = [
 ];
 // ids: null = todos os pinos da foto
 for (const p of PRANCHAS) if (!p.ids) p.ids = Object.keys(FIGS.find(f => f.id === p.fig).pins);
+const REP = { key: "rep", nome: "Sistema reprodutor", sub: "Listas SRF-01 e SRM-01 · aponte onde fica cada estrutura", STRUCTS, FIGS, PRANCHAS };

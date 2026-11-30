@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620">
+<rect width="800" height="620" fill="#fbf7f0"/>
+<path d="M190,0 C175,150 180,300 205,390" stroke="#e5cfae" stroke-width="22" fill="none"/>
+<path d="M610,40 C640,150 640,260 600,330 C570,380 540,420 520,470" stroke="#c97a6a" stroke-width="44" fill="none"/><path d="M610,40 C640,150 640,260 600,330 C570,380 540,420 520,470" stroke="#e8a99a" stroke-width="28" fill="none"/>
+<path d="M266,172 C240,120 225,90 205,40" stroke="#d8c69a" stroke-width="9" fill="none" stroke-linecap="round"/>
+<path d="M560,90 C540,160 500,200 470,236" fill="none" stroke="#b39b5e" stroke-width="14"/><path d="M560,90 C540,160 500,200 470,236" fill="none" stroke="#efe2b4" stroke-width="9"/>
+<path d="M268,172 C320,150 430,160 470,210 C500,250 490,320 440,355 C415,372 395,380 388,384 C360,372 300,330 278,280 C262,240 258,200 268,172 Z" fill="#c96b5e" stroke="#8a3f36" stroke-width="3"/>
+<path d="M282,186 C330,170 420,178 452,218 C478,252 470,312 430,340 C412,352 398,360 390,364 C366,352 314,318 296,276 C282,240 276,206 282,186 Z" fill="#f2c4bf"/>
+<ellipse cx="240" cy="360" rx="22" ry="52" transform="rotate(-25 240 360)" fill="#efe3cc" stroke="#bba67e" stroke-width="3"/>
+<ellipse cx="400" cy="420" rx="45" ry="36" fill="#d9a878" stroke="#a8784a" stroke-width="3"/>
+<ellipse cx="392" cy="478" rx="30" ry="12" fill="#b5463e" stroke="#7d2a24" stroke-width="2"/>
+<path d="M386,488 C366,516 316,522 276,504 C230,482 184,478 160,504 C140,526 132,552 128,566" fill="none" stroke="#e3a7ad" stroke-width="28" stroke-linecap="round"/>
+<path d="M150,540 C118,540 102,572 116,596 L142,598 C152,580 152,560 150,540 Z" fill="#e7a0a8" stroke="#b9737b" stroke-width="2"/>
+<path d="M390,372 L396,455 L386,482 C366,512 316,518 276,500 C230,478 184,474 160,500 C140,522 132,548 128,566" fill="none" stroke="#8a3f36" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M390,372 L396,455 L386,482 C366,512 316,518 276,500 C230,478 184,474 160,500 C140,522 132,548 128,566" fill="none" stroke="#f8dcd6" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="129" cy="574" rx="5" ry="11" fill="#f8dcd6" stroke="#8a3f36" stroke-width="2"/>
+<text x="222" y="300" text-anchor="start" font-family="sans-serif" font-size="12" fill="#7a6a5a">púbis</text>
+<text x="650" y="40" text-anchor="start" font-family="sans-serif" font-size="12" fill="#7a6a5a">reto</text>
+<text x="420" y="450" text-anchor="start" font-family="sans-serif" font-size="11" fill="#7a5a3a">próstata</text>
+<text x="16" y="610" font-family="sans-serif" font-size="13" fill="#7a6a5a">Esquema — pelve masculina em corte sagital (anterior à esquerda).</text>
+</svg>

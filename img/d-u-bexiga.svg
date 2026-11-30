@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 830">
+<rect width="800" height="830" fill="#fbf7f0"/>
+<path d="M400,10 C398,40 402,60 400,92" stroke="#d8c69a" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M120,30 C160,120 220,220 262,276" fill="none" stroke="#b39b5e" stroke-width="16"/><path d="M120,30 C160,120 220,220 262,276" fill="none" stroke="#efe2b4" stroke-width="11"/>
+<path d="M680,30 C640,120 580,220 538,276" fill="none" stroke="#b39b5e" stroke-width="16"/><path d="M680,30 C640,120 580,220 538,276" fill="none" stroke="#efe2b4" stroke-width="11"/>
+<path d="M245,150 C245,70 555,70 555,150 L562,340 C562,410 470,455 432,462 L368,462 C330,455 238,410 238,340 Z" fill="#c96b5e" stroke="#8a3f36" stroke-width="3"/>
+<path d="M270,156 C272,100 528,100 530,156 L536,336 C536,394 462,430 426,438 L374,438 C338,430 264,394 264,336 Z" fill="#f2c4bf" stroke="#d88f8a" stroke-width="2"/>
+<path d="M290,130 C330,120 360,140 400,130 C440,120 470,140 510,130" fill="none" stroke="#d58f92" stroke-width="2.5"/>
+<path d="M292,154 C330,144 360,164 400,154 C440,144 470,164 508,154" fill="none" stroke="#d58f92" stroke-width="2.5"/>
+<path d="M294,178 C330,168 360,188 400,178 C440,168 470,188 506,178" fill="none" stroke="#d58f92" stroke-width="2.5"/>
+<path d="M296,202 C330,192 360,212 400,202 C440,192 470,212 504,202" fill="none" stroke="#d58f92" stroke-width="2.5"/>
+<path d="M298,226 C330,216 360,236 400,226 C440,216 470,236 502,226" fill="none" stroke="#d58f92" stroke-width="2.5"/>
+<path d="M300,250 C330,240 360,260 400,250 C440,240 470,260 500,250" fill="none" stroke="#d58f92" stroke-width="2.5"/>
+<path d="M302,274 C330,264 360,284 400,274 C440,264 470,284 498,274" fill="none" stroke="#d58f92" stroke-width="2.5"/>
+<path d="M318,312 L482,312 L400,436 Z" fill="#f8dcd6" stroke="#e2aaa6" stroke-width="2"/>
+<path d="M318,310 Q400,292 482,310" fill="none" stroke="#cc7f80" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="318" cy="314" rx="9" ry="6" fill="#5a2a2a"/>
+<ellipse cx="482" cy="314" rx="9" ry="6" fill="#5a2a2a"/>
+<path d="M262,276 L310,306 M538,276 L490,306" stroke="#b39b5e" stroke-width="5" stroke-dasharray="6 5"/>
+<ellipse cx="400" cy="414" rx="13" ry="10" fill="#e09a9c" stroke="#c07478" stroke-width="1.5"/>
+<ellipse cx="400" cy="440" rx="11" ry="7" fill="#5a2a2a"/>
+<rect x="352" y="460" width="96" height="22" rx="6" fill="#b5463e" stroke="#7d2a24" stroke-width="2"/>
+<line x1="358" y1="462" x2="362" y2="480" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="366" y1="462" x2="370" y2="480" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="374" y1="462" x2="378" y2="480" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="382" y1="462" x2="386" y2="480" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="390" y1="462" x2="394" y2="480" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="398" y1="462" x2="402" y2="480" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="406" y1="462" x2="410" y2="480" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="414" y1="462" x2="418" y2="480" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="422" y1="462" x2="426" y2="480" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="430" y1="462" x2="434" y2="480" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="438" y1="462" x2="442" y2="480" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="446" y1="462" x2="450" y2="480" stroke="#d77a70" stroke-width="1.5"/>
+<ellipse cx="400" cy="540" rx="82" ry="58" fill="#d9a878" stroke="#a8784a" stroke-width="3"/>
+<rect x="386" y="478" width="28" height="122" fill="#f2c4bf" stroke="#d88f8a" stroke-width="1.5"/>
+<line x1="400" y1="486" x2="400" y2="596" stroke="#c9787a" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="400" cy="538" rx="8" ry="15" fill="#d06a72" stroke="#a84552" stroke-width="1.5"/>
+<rect x="330" y="600" width="140" height="40" rx="6" fill="#b5463e" stroke="#7d2a24" stroke-width="2"/>
+<line x1="336" y1="603" x2="341" y2="637" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="345" y1="603" x2="350" y2="637" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="354" y1="603" x2="359" y2="637" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="363" y1="603" x2="368" y2="637" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="372" y1="603" x2="377" y2="637" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="381" y1="603" x2="386" y2="637" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="390" y1="603" x2="395" y2="637" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="399" y1="603" x2="404" y2="637" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="408" y1="603" x2="413" y2="637" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="417" y1="603" x2="422" y2="637" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="426" y1="603" x2="431" y2="637" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="435" y1="603" x2="440" y2="637" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="444" y1="603" x2="449" y2="637" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="453" y1="603" x2="458" y2="637" stroke="#d77a70" stroke-width="1.5"/>
+<line x1="462" y1="603" x2="467" y2="637" stroke="#d77a70" stroke-width="1.5"/>
+<rect x="392" y="598" width="16" height="44" fill="#f2c4bf" stroke="#d88f8a" stroke-width="1.5"/>
+<rect x="368" y="640" width="64" height="85" fill="#e3a7ad" stroke="#b9737b" stroke-width="2"/>
+<path d="M362,690 l10,-8 l10,8 l10,-8 l10,8 l10,-8 l10,8 l10,-8 l10,8" fill="none" stroke="#7a6a5a" stroke-width="2"/>
+<path d="M368,725 C350,735 350,790 400,796 C450,790 450,735 432,725 Z" fill="#e7a0a8" stroke="#b9737b" stroke-width="2"/>
+<rect x="393" y="640" width="14" height="110" fill="#f2c4bf" stroke="#d88f8a" stroke-width="1.5"/>
+<ellipse cx="400" cy="765" rx="11" ry="18" fill="#f2c4bf" stroke="#d88f8a" stroke-width="1.5"/>
+<path d="M400,782 L400,797" stroke="#5a2a2a" stroke-width="4"/>
+<text x="486" y="530" text-anchor="start" font-family="sans-serif" font-size="12" fill="#7a6a5a">próstata</text>
+<text x="445" y="690" text-anchor="start" font-family="sans-serif" font-size="11" fill="#7a6a5a">corpo esponjoso (cortado)</text>
+<text x="448" y="770" text-anchor="start" font-family="sans-serif" font-size="11" fill="#7a6a5a">glande</text>
+<rect x="20" y="430" width="250" height="215" rx="10" fill="#fff" stroke="#d8cbb4"/>
+<text x="145" y="452" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#7a6a5a">Parede da bexiga (detalhe)</text>
+<text x="145" y="632" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#7a6a5a">externo  ←      →  luz</text>
+<rect x="40" y="465" width="40" height="145" fill="#ead9bd" stroke="#c9b48c"/>
+<rect x="80" y="465" width="80" height="145" fill="#c96b5e" stroke="#8a3f36"/>
+<path d="M84,472 C110,467 130,477 156,472" stroke="#e08f84" stroke-width="2" fill="none"/>
+<path d="M84,484 C110,479 130,489 156,484" stroke="#e08f84" stroke-width="2" fill="none"/>
+<path d="M84,496 C110,491 130,501 156,496" stroke="#e08f84" stroke-width="2" fill="none"/>
+<path d="M84,508 C110,503 130,513 156,508" stroke="#e08f84" stroke-width="2" fill="none"/>
+<path d="M84,520 C110,515 130,525 156,520" stroke="#e08f84" stroke-width="2" fill="none"/>
+<path d="M84,532 C110,527 130,537 156,532" stroke="#e08f84" stroke-width="2" fill="none"/>
+<path d="M84,544 C110,539 130,549 156,544" stroke="#e08f84" stroke-width="2" fill="none"/>
+<path d="M84,556 C110,551 130,561 156,556" stroke="#e08f84" stroke-width="2" fill="none"/>
+<path d="M84,568 C110,563 130,573 156,568" stroke="#e08f84" stroke-width="2" fill="none"/>
+<path d="M84,580 C110,575 130,585 156,580" stroke="#e08f84" stroke-width="2" fill="none"/>
+<path d="M84,592 C110,587 130,597 156,592" stroke="#e08f84" stroke-width="2" fill="none"/>
+<path d="M84,604 C110,599 130,609 156,604" stroke="#e08f84" stroke-width="2" fill="none"/>
+<rect x="160" y="465" width="35" height="145" fill="#f4d7c8" stroke="#d6aa94"/>
+<path d="M195,465 L218,465 C236,480 210,495 228,510 C246,525 210,540 228,555 C246,570 210,590 222,610 L195,610 Z" fill="#ee9ea4" stroke="#c9737b"/>
+<line x1="270" y1="520" x2="242" y2="300" stroke="#b8a890" stroke-dasharray="5 4"/>
+<text x="16" y="820" font-family="sans-serif" font-size="13" fill="#7a6a5a">Esquema — bexiga aberta (vista anterior) e uretra masculina retificada.</text>
+</svg>

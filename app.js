@@ -1,5 +1,19 @@
 /* Atlas de estudo — lógica */
 (() => {
+  // ---------- sistema (urinário / reprodutor) ----------
+  const SISTEMAS = { uri: URI, rep: REP };
+  const qsS = new URLSearchParams(location.search).get("s");
+  let SKEY = SISTEMAS[qsS] ? qsS : localStorage.getItem("anat.sis");
+  if (!SISTEMAS[SKEY]) SKEY = "uri";
+  localStorage.setItem("anat.sis", SKEY);
+  const DS = SISTEMAS[SKEY];
+  const { STRUCTS, FIGS, PRANCHAS } = DS;
+  const K = k => SKEY === "rep" ? "anat." + k : `anat.${SKEY}.` + k;
+  document.querySelectorAll("#sisSwitch a").forEach(a => a.classList.toggle("active", a.dataset.s === SKEY));
+  document.querySelector("h1").textContent = "Atlas de estudo · " + DS.nome;
+  document.querySelector(".sub").textContent = DS.sub;
+  document.title = "Atlas de estudo — " + DS.nome;
+
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const byId = Object.fromEntries(STRUCTS.map(s => [s.id, s]));
@@ -10,9 +24,9 @@
     get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
     set(k, v) { localStorage.setItem(k, JSON.stringify(v)); },
   };
-  let overrides = LS.get("anat.pins", {});   // {figId: {structId: [x,y] | null}}
-  let known = LS.get("anat.known", {});      // {id: "sei" | "rev"}
-  let stats = LS.get("anat.stats", {});      // {id: {ok, bad}}
+  let overrides = LS.get(K("pins"), {});   // {figId: {structId: [x,y] | null}}
+  let known = LS.get(K("known"), {});      // {id: "sei" | "rev"}
+  let stats = LS.get(K("stats"), {});      // {id: {ok, bad}}
 
   function pinsOf(fig) {
     const out = { ...fig.pins };
@@ -23,14 +37,14 @@
   function figsWith(id) { return FIGS.filter(f => pinsOf(f)[id]); }
   function addStat(id, ok) {
     const s = stats[id] || { ok: 0, bad: 0 };
-    ok ? s.ok++ : s.bad++; stats[id] = s; LS.set("anat.stats", stats);
+    ok ? s.ok++ : s.bad++; stats[id] = s; LS.set(K("stats"), stats);
   }
 
   // ---------- estado ----------
   const st = { view: "explorar", sys: "all", sel: null, fig: FIGS[0].id, labelMode: "sel", zoom: 1, edit: false, q: "" };
 
   const inSys = s => st.sys === "all" || s.sys === st.sys || s.sys === "FM";
-  const figInSys = f => st.sys === "all" || f.sys === st.sys;
+  const figInSys = f => st.sys === "all" || f.sys === st.sys || f.sys === "FM";
 
   // ---------- navegação ----------
   $$(".tabs button").forEach(b => b.onclick = () => setView(b.dataset.view));
@@ -109,7 +123,7 @@
       const has = st.sel && pinsOf(f)[st.sel];
       c.className = "figtab " + f.tipo + " sys" + f.sys + (f.id === st.fig ? " active" : "") + (has ? " has" : "");
       c.innerHTML = `<span class="ic">${f.tipo === "foto" ? "📷" : "✏️"}</span>
-        <span class="tx"><small>${f.tipo === "foto" ? "Foto do modelo" : "Esquema"}${f.sys === "F" ? " · fem." : " · masc."}</small>${f.t.replace("Foto · ", "")}</span>
+        <span class="tx"><small>${f.tipo === "foto" ? "Foto do modelo" : "Esquema"}${f.sys === "F" ? " · fem." : f.sys === "M" ? " · masc." : ""}</small>${f.t.replace(/^(Foto|Esquema) · /, "")}</span>
         ${has ? `<span class="hasdot" title="Mostra a estrutura selecionada"></span>` : ""}`;
       c.onclick = () => { st.fig = f.id; st.zoom = 1; $("#zoom").value = 1; renderAll(); };
       bar.appendChild(c);
@@ -211,7 +225,7 @@
   function setOverride(figId, id, val) {
     overrides[figId] = overrides[figId] || {};
     overrides[figId][id] = val;
-    LS.set("anat.pins", overrides);
+    LS.set(K("pins"), overrides);
     renderAll();
   }
   function enableDrag(p, fig, id) {
@@ -277,15 +291,15 @@
   $("#btnRemovePin").onclick = () => { if (st.sel) setOverride(st.fig, st.sel, null); };
   $("#btnExport").onclick = () => {
     const blob = new Blob([JSON.stringify(overrides, null, 1)], { type: "application/json" });
-    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "ajustes-pinos.json"; a.click();
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `ajustes-pinos-${SKEY}.json`; a.click();
   };
   $("#fileImport").onchange = async e => {
     const f = e.target.files[0]; if (!f) return;
-    try { overrides = JSON.parse(await f.text()); LS.set("anat.pins", overrides); renderAll(); alert("Ajustes importados."); }
+    try { overrides = JSON.parse(await f.text()); LS.set(K("pins"), overrides); renderAll(); alert("Ajustes importados."); }
     catch { alert("Arquivo inválido."); }
   };
   $("#btnReset").onclick = () => {
-    if (confirm("Apagar todos os seus ajustes de pinos e voltar ao padrão?")) { overrides = {}; LS.set("anat.pins", overrides); renderAll(); }
+    if (confirm("Apagar todos os seus ajustes de pinos e voltar ao padrão?")) { overrides = {}; LS.set(K("pins"), overrides); renderAll(); }
   };
 
   // ---------- painel info ----------
@@ -302,13 +316,13 @@
       <h3>Onde fica</h3><p>${s.onde}</p>
       <h3>Como achar no modelo</h3><p class="tip">${s.dica}</p>
       <h3>Aparece em</h3>
-      <div class="figlist">${figs.length ? figs.map(f => `<button class="chip ${f.id === st.fig ? "active" : ""}" data-f="${f.id}">${f.tipo === "foto" ? "📷" : "✏️"} ${f.t.replace("Foto · ", "")}</button>`).join("") : `<span style="color:#999;font-size:13px">Nenhuma figura ainda — use “Editar pinos” para marcar.</span>`}</div>
+      <div class="figlist">${figs.length ? figs.map(f => `<button class="chip ${f.id === st.fig ? "active" : ""}" data-f="${f.id}">${f.tipo === "foto" ? "📷" : "✏️"} ${f.t.replace(/^(Foto|Esquema) · /, "")}</button>`).join("") : `<span style="color:#999;font-size:13px">Nenhuma figura ainda — use “Editar pinos” para marcar.</span>`}</div>
       ${s.ref ? "" : `<div class="knowbtns"><button data-k="sei" class="${known[s.id] === "sei" ? "on" : ""}">✓ Já sei apontar</button><button data-k="rev" class="${known[s.id] === "rev" ? "on rev" : ""}">↻ Revisar</button></div>`}
       ${stt ? `<div class="stat">Quiz: ${stt.ok} acerto(s), ${stt.bad} erro(s)</div>` : ""}`;
     $$(".figlist .chip", el).forEach(b => b.onclick = () => { st.fig = b.dataset.f; renderAll(); });
     $$(".knowbtns button", el).forEach(b => b.onclick = () => {
       known[s.id] = known[s.id] === b.dataset.k ? undefined : b.dataset.k;
-      LS.set("anat.known", known); renderInfo(); renderTree();
+      LS.set(K("known"), known); renderInfo(); renderTree();
     });
   }
 
@@ -456,7 +470,7 @@
         $(".nm", r).onclick = () => { setView("explorar"); select(s.id); };
         $$("button", r).forEach(b => b.onclick = () => {
           known[s.id] = known[s.id] === b.dataset.k ? undefined : b.dataset.k;
-          LS.set("anat.known", known); renderChecklist();
+          LS.set(K("known"), known); renderChecklist();
         });
         d.appendChild(r);
       }

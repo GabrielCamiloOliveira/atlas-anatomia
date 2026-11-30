@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560">
+<rect width="800" height="560" fill="#fbf7f0"/>
+<path d="M190,0 C175,150 180,300 205,390" stroke="#e5cfae" stroke-width="22" fill="none"/>
+<path d="M330,150 C380,90 470,90 480,150 C490,210 450,260 420,300" stroke="#c96b5e" stroke-width="60" fill="none" stroke-linecap="round"/>
+<path d="M420,300 C400,360 380,420 360,500" stroke="#e3a196" stroke-width="30" fill="none"/>
+<path d="M640,40 C660,200 620,330 540,520" stroke="#e8a99a" stroke-width="34" fill="none"/>
+<path d="M226,232 C232,212 250,212 264,248" stroke="#d8c69a" stroke-width="7" fill="none"/>
+<path d="M262,250 C300,215 380,215 400,262 C412,300 380,340 340,352 L312,356 C290,340 262,300 262,250 Z" fill="#c96b5e" stroke="#8a3f36" stroke-width="3"/>
+<path d="M276,256 C306,230 372,230 386,266 C394,296 368,326 338,336 L316,340 C298,328 276,296 276,256 Z" fill="#f2c4bf"/>
+<ellipse cx="240" cy="380" rx="20" ry="48" transform="rotate(-25 240 380)" fill="#efe3cc" stroke="#bba67e" stroke-width="3"/>
+<ellipse cx="300" cy="420" rx="26" ry="11" transform="rotate(-60 300 420)" fill="#b5463e" stroke="#7d2a24" stroke-width="2"/>
+<path d="M314,350 C312,380 305,410 292,452" fill="none" stroke="#8a3f36" stroke-width="9" stroke-linecap="round"/><path d="M314,350 C312,380 305,410 292,452" fill="none" stroke="#f8dcd6" stroke-width="5" stroke-linecap="round"/>
+<path d="M250,470 C270,455 330,455 380,500" stroke="#e7a0a8" stroke-width="10" fill="none"/>
+<text x="450" y="70" text-anchor="start" font-family="sans-serif" font-size="12" fill="#7a6a5a">útero</text>
+<text x="395" y="440" text-anchor="start" font-family="sans-serif" font-size="12" fill="#7a6a5a">vagina</text>
+<text x="660" y="40" text-anchor="start" font-family="sans-serif" font-size="12" fill="#7a6a5a">reto</text>
+<text x="186" y="300" text-anchor="start" font-family="sans-serif" font-size="12" fill="#7a6a5a">púbis</text>
+<text x="230" y="500" text-anchor="start" font-family="sans-serif" font-size="11" fill="#7a6a5a">vestíbulo</text>
+<text x="16" y="550" font-family="sans-serif" font-size="13" fill="#7a6a5a">Esquema — pelve feminina em corte sagital: uretra curta (~4 cm), anterior à vagina.</text>
+</svg>
