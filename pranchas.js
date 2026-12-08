@@ -47,7 +47,7 @@ const PRANCHAS = [
       "trig_anal", "esfincter_anus", "levantador", "coccix"] },
   { id: "ff-posterior", sys: "F", fig: "f-posterior", ar: 1.175, foto: true, t: "Foto do modelo — pelve feminina, vista posterior",
     sub: "Modelo do laboratório · pinos aproximados, confira no modelo",
-    ids: ["sacro", "piriforme", "coccix", "apice_coccigeo", "levantador", "trig_anal", "esfincter_anus"] },
+    ids: ["sacro", "piriforme", "coccix", "apice_coccigeo", "levantador", "trig_anal", "esfincter_anus", "tuberosidade_isq"] },
   { id: "ff-sagital", sys: "F", fig: "f-sagital", ar: 1.253, foto: true, t: "Foto do modelo — assoalho pélvico em corte sagital",
     sub: "Modelo do laboratório, face medial · pinos aproximados, confira no modelo",
     ids: ["lig_inguinal", "sinfise", "face_sinfisial", "puborretal", "pubococcigeo", "iliococcigeo", "levantador",

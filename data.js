@@ -547,7 +547,7 @@ const FIGS = [
   { id: "f-perineo", t: "Foto · Períneo feminino", src: "img/f-perineo.jpg", sys: "F", tipo: "foto", w: 100, h: 100,
     nota: "Modelo de pelve feminina visto de baixo (cóccix em cima, vulva embaixo). Pinos aproximados — confira no lab.",
     pins: {
-      coccix: [50, 10], esfincter_anus: [52, 24], levantador: [40, 42], transv_sup: [37, 53], transv_prof: [72, 46],
+      coccix: [50, 10], esfincter_anus: [52, 24], levantador: [40, 42], transv_sup: [37, 53], transv_prof: [46, 62.5],
       corpo_perineal: [57, 48], isquiocavernoso: [72, 68], bulboesponjoso: [67, 60],
       ostio_vagina: [59, 63], ostio_uretral_f: [61, 73], vestibulo: [57, 68], labios_maiores: [65, 74], glande_clit: [61, 80],
       ostios_vest_maiores: [55, 59], trig_anal: [47, 30], trig_urogenital: [64, 58], tuberosidade_isq: [24, 52],
@@ -556,7 +556,7 @@ const FIGS = [
     nota: "Mesmo modelo visto por trás: sacro, cóccix e assoalho pélvico. Pinos aproximados — confira no lab.",
     pins: {
       sacro: [47, 48], coccix: [52, 79], apice_coccigeo: [52, 85], levantador: [40, 76], esfincter_anus: [54, 92],
-      piriforme: [32, 57], trig_anal: [56, 89],
+      piriforme: [32, 57], trig_anal: [56, 89], tuberosidade_isq: [80.5, 79],
     } },
   { id: "f-sagital", t: "Foto · Pelve feminina (sagital)", src: "img/f-sagital-assoalho.jpg", sys: "F", tipo: "foto", w: 100, h: 100,
     nota: "Hemipelve em corte sagital mostrando o levantador do ânus por dentro. Pinos aproximados — confira no lab.",
@@ -619,7 +619,7 @@ const FIGS = [
       sinfise: [27, 47], bexiga: [42, 37], reto: [70, 48], sacro: [80, 20], coccix: [77, 57],
       ostio_int_uretra: [50, 45], prostata: [54, 50], base_prostata: [55, 46.5], apice_prostata: [50, 55.5],
       uretra_prostatica: [49, 50], coliculo: [51, 52], ducto_ejaculatorio: [53, 48], vesicula_seminal: [58, 44],
-      uretra_membranacea: [48, 57], bulbouretrais: [51, 58], bulbo_penis: [42, 59],
+      uretra_membranacea: [50, 55.8], bulbouretrais: [52.5, 56.8], bulbo_penis: [48, 58.5], ducto_deferente: [62.5, 34.5],
       uretra_esponjosa: [30, 56.5], corpos_cavernosos: [27, 53], corpo_esponjoso: [22, 59],
       glande: [6, 74], fossa_navicular: [7, 72], ostio_ext_uretra: [5, 77], lig_suspensor: [15, 51],
       testiculo: [23, 69], escroto: [23, 78], esfincter_anus: [63, 62],
