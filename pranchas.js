@@ -83,9 +83,9 @@ const PRANCHAS = [
       "corpo_esponjoso", "uretra_esponjosa", "pele_penis", "tela_subcut", "prepucio", "frenulo_prepucio", "coroa_glande",
       "glande", "ostio_ext_uretra"] },
   // ---------------------- FOTOS DOS MODELOS (masculino) ----------------------
-  { id: "fm-sagital", sys: "M", fig: "m-sagital", ar: 0.811, foto: true, t: "Foto do modelo — pelve masculina em corte sagital",
+  { id: "fm-sagital", sys: "M", fig: "m-sagital", ar: 0.792, foto: true, t: "Foto do modelo — pelve masculina em corte sagital",
     sub: "Modelo do laboratório · pinos aproximados, confira no modelo", ids: null },
-  { id: "fm-sagital-det", sys: "M", fig: "m-sagital", ar: 0.811, foto: true, crop: "auto", t: "Foto do modelo — próstata e uretra (detalhe)",
+  { id: "fm-sagital-det", sys: "M", fig: "m-sagital", ar: 0.792, foto: true, crop: "auto", t: "Foto do modelo — próstata e uretra (detalhe)",
     sub: "Recorte ampliado do corte sagital · pinos aproximados",
     ids: ["vesicula_seminal", "ostio_int_uretra", "base_prostata", "prostata", "uretra_prostatica", "coliculo",
       "ducto_ejaculatorio", "apice_prostata", "uretra_membranacea", "bulbouretrais", "bulbo_penis"] },
@@ -101,6 +101,20 @@ const PRANCHAS = [
     sub: "Vista posterior · pinos aproximados", ids: null },
   { id: "fm-penis", sys: "M", fig: "m-penis", ar: 0.972, foto: true, t: "Foto do modelo — peça do pênis",
     sub: "Modelo do laboratório · pinos aproximados", ids: null },
+  { id: "pr-lp-utero", sys: "F", fig: "lp-utero", ar: 1.189, foto: true, t: "Última prova — útero, tubas e ovários (peça de mão)",
+    sub: "Foto da última prova · pinos aproximados, confira no modelo", ids: null },
+  { id: "pr-lp-vulva", sys: "F", fig: "lp-vulva", ar: 1.126, foto: true, t: "Última prova — vulva — modelo externo",
+    sub: "Foto da última prova · pinos aproximados, confira no modelo", ids: null },
+  { id: "pr-lp-perineo-f", sys: "F", fig: "lp-perineo-f", ar: 0.985, foto: true, t: "Última prova — períneo feminino (modelo com ossos)",
+    sub: "Foto da última prova · pinos aproximados, confira no modelo", ids: null },
+  { id: "pr-lp-pelve-post", sys: "F", fig: "lp-pelve-post", ar: 1.07, foto: true, t: "Última prova — pelve feminina com assoalho (posterior)",
+    sub: "Foto da última prova · pinos aproximados, confira no modelo", ids: null },
+  { id: "pr-lp-pelve-ant", sys: "FM", fig: "lp-pelve-ant", ar: 1.101, foto: true, t: "Última prova — pelve óssea feminina (anterior)",
+    sub: "Foto da última prova · pinos aproximados, confira no modelo", ids: null },
+  { id: "pr-lp-funiculo", sys: "M", fig: "lp-funiculo", ar: 0.703, foto: true, t: "Última prova — funículo espermático e testículo",
+    sub: "Foto da última prova · pinos aproximados, confira no modelo", ids: null },
+  { id: "pr-lp-escroto", sys: "M", fig: "lp-escroto", ar: 0.796, foto: true, t: "Última prova — escroto aberto e testículo",
+    sub: "Foto da última prova · pinos aproximados, confira no modelo", ids: null },
 ];
 // ids: null = todos os pinos da foto
 for (const p of PRANCHAS) if (!p.ids) p.ids = Object.keys(FIGS.find(f => f.id === p.fig).pins);

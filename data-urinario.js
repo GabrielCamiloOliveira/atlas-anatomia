@@ -215,6 +215,8 @@ const URI = (() => {
       pins: { u_glomerulo: [45, 40], u_aferente: [17, 32] } },
     { id: "u-bexiga", t: "Foto · Bexiga aberta (modelo)", src: "img/u-bexiga.jpg", sys: "FM", tipo: "foto", w: 100, h: 100, ar: 0.741,
       nota: NOTA_FOTO, pins: { u_ureter: [20, 15], u_ostios_ureter: [44, 32], u_pregas: [30, 60], u_t_muscular: [11, 45] } },
+    { id: "lp-rim-corte", t: "Foto · Rim em corte coronal (última prova)", src: "img/lp-rim-corte.jpg", sys: "FM", tipo: "foto", w: 100, h: 100, ar: 0.751,
+      nota: "Foto da última prova prática. Pinos aproximados — confira no lab.", pins: { u_cortex: [88.9, 47.6], u_piramide: [73.0, 42.9], u_papila: [62.7, 46.0], u_coluna: [76.2, 53.2], u_calice_menor: [54.0, 38.1], u_calice_maior: [25.4, 57.1], u_seio: [41.3, 47.6], u_hilo: [28.6, 39.7], u_aa_segment: [38.1, 59.5], u_aa_arq: [84.9, 51.6], u_v_arq: [84.1, 57.9], u_capsula: [92.5, 39.7], u_polo_sup: [68.3, 7.9], u_polo_inf: [36.5, 90.5], u_medula: [31.7, 74.6] } },
   ];
 
   const PRANCHAS = [
@@ -234,6 +236,7 @@ const URI = (() => {
     { id: "pu-f-nefron", sys: "FM", fig: "u-nefron", ar: 1.5, foto: true, crop: "auto", t: "Foto do modelo — vasos do néfron", sub: "Recorte da parte vascular · pinos aproximados", ids: null },
     { id: "pu-f-corp", sys: "FM", fig: "u-corpusculo", ar: 1.582, foto: true, t: "Foto do modelo — corpúsculo renal", sub: "Pinos aproximados", ids: null },
     { id: "pu-f-bexiga", sys: "FM", fig: "u-bexiga", ar: 0.741, foto: true, t: "Foto do modelo — bexiga aberta", sub: "Pinos aproximados", ids: null },
+    { id: "pu-lp-rim-corte", sys: "FM", fig: "lp-rim-corte", ar: 0.751, foto: true, t: "Última prova — rim em corte coronal", sub: "Foto da última prova · pinos aproximados", ids: null },
   ];
   for (const p of PRANCHAS) if (!p.ids) p.ids = Object.keys(FIGS.find(f => f.id === p.fig).pins);
 
